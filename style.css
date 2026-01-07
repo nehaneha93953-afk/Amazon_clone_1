@@ -249,15 +249,18 @@ ul a{
 .foot-panel4{
     background-color: #0f1111;
     color: white;
-    height: 100px;
+    height:100px;
     font-size: 0.7rem;
     text-align: center;
-}
+}  
 
 .pages{
     padding-top: 25px;
+    
 }
 
 .copyright{
     padding-top: 5px;
+    
 }
+
